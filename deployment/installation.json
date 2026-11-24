@@ -1,0 +1,22 @@
+{
+  "installedAtUtc": "2026-11-23T15:10:13.788496+00:00",
+  "name": "SuppliesnDemandsScalping",
+  "version": "1.0.0",
+  "packagePath": "/Users/phucnguyen/cAlgo/Sources/Robots/SuppliesnDemandsScalping.algo",
+  "sourcePath": "/Users/phucnguyen/cAlgo/Sources/Robots/SuppliesnDemandsScalping",
+  "packageBytes": 136939,
+  "sha256": "79df4cba6bee9677d034c59016ca853abcef2763cc813814ce267ec3acd0e28c",
+  "defaultSymbol": "XAUUSD",
+  "defaultTimeFrame": "M5",
+  "parameterCount": 80,
+  "presetsValidated": [
+    "v1.0_ftmo_10_19_vn.cbotset",
+    "v1.0_ftmo_flagship_m15.cbotset",
+    "v1.0_ftmo_m15_runner.cbotset",
+    "v1.1_ftmo_challenge_075.cbotset",
+    "v2.0_ftmo_breaker_cushion.cbotset",
+    "v2.0_ftmo_step1_fastpass.cbotset"
+  ],
+  "instanceStarted": false,
+  "verification": "Metadata, preset keys, and SHA-256 hashes verified; no cTrader instance started"
+}

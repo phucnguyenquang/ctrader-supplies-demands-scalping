@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <Version>1.0.0</Version>
+    <RollForward>Major</RollForward>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AlgoPublish>false</AlgoPublish>
+    <IncludeSource>true</IncludeSource>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="SuppliesnDemandsScalping.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="cTrader.Automate" Version="1.0.19" />
+  </ItemGroup>
+
+  <Target Name="SetPackageName" BeforeTargets="_ExtractMetadata;_BundleAlgo">
+    <PropertyGroup>
+      <_AlgoFileName>SuppliesnDemandsScalping.algo</_AlgoFileName>
+      <_AlgoFilePath>$(OutDir)SuppliesnDemandsScalping.algo</_AlgoFilePath>
+      <_AlgoMetadataFilePath>$(OutDir)SuppliesnDemandsScalping.algo.metadata</_AlgoMetadataFilePath>
+    </PropertyGroup>
+  </Target>
+</Project>

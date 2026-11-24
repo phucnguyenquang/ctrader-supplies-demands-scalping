@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <RollForward>Major</RollForward>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <AlgoPublish>false</AlgoPublish>
+    <AlgoBuild>false</AlgoBuild>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../SuppliesnDemandsScalping/SuppliesnDemandsScalping.cs" Link="SuppliesnDemandsScalping.cs" />
+    <Compile Include="../SuppliesnDemandsScalping.Backtester/BacktestModels.cs" Link="Backtester/BacktestModels.cs" />
+    <Compile Include="../SuppliesnDemandsScalping.Backtester/CsvBarLoader.cs" Link="Backtester/CsvBarLoader.cs" />
+    <Compile Include="../SuppliesnDemandsScalping.Backtester/PresetLoader.cs" Link="Backtester/PresetLoader.cs" />
+    <Compile Include="../SuppliesnDemandsScalping.Backtester/BacktestEngine.cs" Link="Backtester/BacktestEngine.cs" />
+    <Compile Include="SndStrategyCoreTests.cs" />
+    <Compile Include="BacktesterTests.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="cTrader.Automate" Version="1.0.19" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+</Project>
